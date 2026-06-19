@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#"><img src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-cp-zion/img/flipkart-plus_8d85f4.png" alt="Flipkart Logo" class="logo-img" style="width: 75px; height: auto; background: none; padding: 0;"></a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products, brands and more">
+                <button class="search-btn"><span class="material-icons">search</span></button>
+            </div>
+            <div class="nav-links">
+                <button class="login-btn" id="loginBtn" onclick="toggleLogin()">Login</button>
+                <button class="login-btn" id="logoutBtn" style="display: none;" onclick="logout()">Logout</button>
+                <a href="#" class="nav-link">Become a Seller</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">More <span class="material-icons" style="font-size: 16px; vertical-align: middle;">expand_more</span></a>
+                </div>
+                <a href="#" class="nav-link cart-link"><span class="material-icons">shopping_cart</span> Cart</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Categories -->
+    <nav class="categories">
+        <div class="cat-item">
+            <img src="assets/mobiles.png" alt="Mobiles">
+            <span>Mobiles</span>
+        </div>
+        <div class="cat-item">
+            <img src="assets/fashion.png" alt="Fashion">
+            <span>Fashion</span>
+        </div>
+        <div class="cat-item">
+            <img src="assets/mobiles.png" alt="Electronics">
+            <span>Electronics</span>
+        </div>
+        <div class="cat-item">
+            <img src="assets/fashion.png" alt="Home">
+            <span>Home</span>
+        </div>
+        <div class="cat-item">
+            <img src="assets/mobiles.png" alt="Travel">
+            <span>Travel</span>
+        </div>
+        <div class="cat-item">
+            <img src="assets/fashion.png" alt="Appliances">
+            <span>Appliances</span>
+        </div>
+        <div class="cat-item">
+            <img src="assets/mobiles.png" alt="Toys">
+            <span>Beauty, Toys & More</span>
+        </div>
+    </nav>
+
+    <!-- Banner Carousel -->
+    <section class="banner-carousel">
+        <div class="carousel-container">
+            <img src="assets/banner.png" alt="Promo Banner" class="carousel-slide active">
+            <!-- Simulating more slides with the same image for demonstration -->
+            <img src="assets/banner.png" alt="Promo Banner 2" class="carousel-slide">
+        </div>
+        <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button>
+    </section>
+
+    <!-- Main Content Grid -->
+    <main class="main-content">
+        <!-- Section 1 -->
+        <section class="product-section">
+            <div class="section-header">
+                <h2>Best of Electronics</h2>
+                <button class="view-all-btn">VIEW ALL</button>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="assets/mobiles.png" alt="Product">
+                    </div>
+                    <h3>Top Mirrorless Cameras</h3>
+                    <p class="price">Shop Now!</p>
+                    <p class="desc">Canon, Sony, Fujifilm...</p>
+                </div>
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="assets/mobiles.png" alt="Product">
+                    </div>
+                    <h3>Premium PowerBanks</h3>
+                    <p class="price">From ₹999</p>
+                    <p class="desc">Mi, Realme & more</p>
+                </div>
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="assets/fashion.png" alt="Product">
+                    </div>
+                    <h3>Designer Cases</h3>
+                    <p class="price">Just ₹199</p>
+                    <p class="desc">For Top Models</p>
+                </div>
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="assets/mobiles.png" alt="Product">
+                    </div>
+                    <h3>Best True Wireless</h3>
+                    <p class="price">Grab Now</p>
+                    <p class="desc">Boat, Boult & More</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2 -->
+        <section class="product-section">
+            <div class="section-header">
+                <h2>Beauty, Food, Toys & more</h2>
+                <button class="view-all-btn">VIEW ALL</button>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="assets/fashion.png" alt="Product">
+                    </div>
+                    <h3>Premium Men's Clothing</h3>
+                    <p class="price">Min 50% Off</p>
+                    <p class="desc">Top Brands</p>
+                </div>
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="assets/fashion.png" alt="Product">
+                    </div>
+                    <h3>Sunglasses & Frames</h3>
+                    <p class="price">Up to 80% Off</p>
+                    <p class="desc">Fastrack, Ray-Ban</p>
+                </div>
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="assets/mobiles.png" alt="Product">
+                    </div>
+                    <h3>Toys & Games</h3>
+                    <p class="price">From ₹99</p>
+                    <p class="desc">Action Figures & More</p>
+                </div>
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="assets/fashion.png" alt="Product">
+                    </div>
+                    <h3>Sports & Fitness</h3>
+                    <p class="price">Min 30% Off</p>
+                    <p class="desc">Explore Range</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3 -->
+        <section class="product-section">
+            <div class="section-header">
+                <h2>Top Deals on Fashion</h2>
+                <button class="view-all-btn">VIEW ALL</button>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="assets/fashion.png" alt="Product">
+                    </div>
+                    <h3>Running Shoes</h3>
+                    <p class="price">Min 40% Off</p>
+                    <p class="desc">Puma, Nike & More</p>
+                </div>
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="assets/fashion.png" alt="Product">
+                    </div>
+                    <h3>Trendy Backpacks</h3>
+                    <p class="price">Under ₹799</p>
+                    <p class="desc">Wildcraft, Skybags</p>
+                </div>
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="assets/fashion.png" alt="Product">
+                    </div>
+                    <h3>Watches for Men</h3>
+                    <p class="price">Up to 70% Off</p>
+                    <p class="desc">Titan, Fastrack</p>
+                </div>
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="assets/fashion.png" alt="Product">
+                    </div>
+                    <h3>Casual Shirts</h3>
+                    <p class="price">From ₹399</p>
+                    <p class="desc">Roadster, HRX</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="toggleLogin()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-left">
+                    <h2>Login</h2>
+                    <p>Get access to your Orders, Wishlist and Recommendations</p>
+                </div>
+                <div class="modal-right">
+                    <input type="text" placeholder="Enter Email/Mobile number" class="login-input">
+                    <p class="terms">By continuing, you agree to Flipkart's <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.</p>
+                    <button class="req-otp-btn" onclick="login()">Request OTP</button>
+                    <div class="create-acc">
+                        <a href="#">New to Flipkart? Create an account</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-columns">
+            <div class="col">
+                <h4>ABOUT</h4>
+                <a href="#">Contact Us</a>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Flipkart Stories</a>
+            </div>
+            <div class="col">
+                <h4>HELP</h4>
+                <a href="#">Payments</a>
+                <a href="#">Shipping</a>
+                <a href="#">Cancellation & Returns</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="col">
+                <h4>POLICY</h4>
+                <a href="#">Return Policy</a>
+                <a href="#">Terms Of Use</a>
+                <a href="#">Security</a>
+                <a href="#">Privacy</a>
+            </div>
+            <div class="col">
+                <h4>SOCIAL</h4>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">YouTube</a>
+            </div>
+            <div class="col border-left">
+                <h4>Mail Us:</h4>
+                <p>Flipkart Internet Private Limited,<br> Buildings Alyssa, Begonia &<br> Clove Embassy Tech Village,<br> Outer Ring Road, Devarabeesanahalli Village,<br> Bengaluru, 560103,<br> Karnataka, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2007-2026 Flipkart.com</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
